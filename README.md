@@ -27,7 +27,7 @@ One-Path solves the **Travelling Salesman Problem (TSP)**. Given **n** islands p
 ## 4. Installation, access and testing
 ### Running locally
 #### Install and setup
-Make sure you are using Python 3.13, then run:
+Make sure you are using Python 3.14, then run:
 
 ```sh
 
@@ -37,13 +37,13 @@ cd GeneticAlgorithmVisualiser
 
 # macOS / Linux
 
-python3.13 -m venv .venv
+python3.14 -m venv .venv
 
 source .venv/bin/activate
 
 # Windows (PowerShell)
 
-py -3.13 -m venv .venv
+py -3.14 -m venv .venv
 
 .\.venv\Scripts\Activate.ps1
 
@@ -378,7 +378,7 @@ These results provide exploratory evidence of a runtime–solution-quality trade
 | Package | Version | Purpose |
 |---|---|---|
 | Django | 6.1.2 | Web framework, routing, tests |
-| asgiref | 3.13.0 | Django dependency |
+| asgiref | 3.14.0 | Django dependency |
 | sqlparse | 0.6.0 | Django dependency |
 | tzdata | 2026.5 | Time zone data |
 | gunicorn | 23.0.0 | Production WSGI server |
