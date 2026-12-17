@@ -31,9 +31,9 @@ Make sure you are using Python 3.13, then run:
 
 ```sh
 
-git clone https://github.com/ColumXB/One-Path.git
+git clone https://github.com/Dightful/GeneticAlgorithmVisualiser.git
 
-cd One-Path
+cd GeneticAlgorithmVisualiser
 
 # macOS / Linux
 
