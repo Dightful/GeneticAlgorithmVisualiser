@@ -385,6 +385,3 @@ These results provide exploratory evidence of a runtime–solution-quality trade
 | whitenoise | 6.9.0 | Serves static files in production |
 
 The algorithms themselves use only the Python standard library (`random`, `itertools`, `math`, `threading`). The front end is plain HTML, CSS and JavaScript with no external libraries.
-
-#### Kadeem Hannan
-**Reported use:** No generative AI used.
